@@ -14,7 +14,7 @@
 - 🤖 I build complete robots end to end: **CAD → 3D printing → electronics → firmware → AI**
 - 📄 Co-author of a **published research paper** in IJIRT (2026) on a 3D-printed underwater ROV
 - 🏛️ Co-holder of a **registered industrial design** (Design No. 496211-001, The Patent Office, Govt. of India)
-- 🔬 Interested in mobile robotics, planetary rovers, aerial systems and vision-guided control
+- 🔬 Interested in mobile robotics, planetary rovers, aerial systems and machine learning for robots
 
 ---
 
@@ -32,7 +32,6 @@
 | Project | What it does | Tech |
 |---|---|---|
 | 🌊 **[Underwater ROV for Marine Robotics](https://github.com/RitikaMhatre23/underwater-rov-marine-robotics)** | 3D-printed ROV with Wi-Fi web control, live ESP32-CAM video and pressure/temperature/obstacle sensing. Published paper + registered design | ESP32-S3, ESP32-CAM, BMP280, L298N, CAD |
-| 🛰️ **[Satellite Tracking Gimbal + YOLO](https://github.com/RitikaMhatre23/satellite-tracking-gimbal-yolo)** | 3-axis gimbal that turns toward a satellite detected by a custom-trained YOLO model | ESP32, YOLO, Python, OpenCV |
 | 💊 **[Smart Pill Delivery Robot](https://github.com/RitikaMhatre23/smart-pill-delivery-robot)** | Hospital medicine-delivery robot with line following, RFID ward stops and ML static vs dynamic obstacle classification | Arduino Mega, Raspberry Pi 4, scikit-learn, Fusion 360 |
 
 ### 🔧 More robotics builds
@@ -49,7 +48,7 @@
 
 **Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)
 
-**AI / Vision:** ![YOLO](https://img.shields.io/badge/YOLO-111F68?logo=yolo&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+**AI / ML:** ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 
 **Hardware:** ![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white) ![Arduino Mega](https://img.shields.io/badge/Arduino%20Mega-00979D?logo=arduino&logoColor=white)
 
