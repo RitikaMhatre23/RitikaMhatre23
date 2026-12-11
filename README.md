@@ -35,9 +35,6 @@
 | 💊 **[Smart Pill Delivery Robot](https://github.com/RitikaMhatre23/smart-pill-delivery-robot)** | Hospital medicine-delivery robot with line following, RFID ward stops and ML static vs dynamic obstacle classification | Arduino Mega, Raspberry Pi 4, scikit-learn, Fusion 360 |
 | 🩺 **[Smart IoT Vital Sign Robot](https://github.com/RitikaMhatre23/smart-iot-vital-sign-robot)** | 1.22 m health-assistant robot that measures HR, SpO₂ and contactless body temperature, then streams them to an IoT dashboard with staff alerts (individual project, in development) | ESP32, Raspberry Pi 4, MAX30102, MLX90614, MQTT |
 
-### 🔧 Other builds
-- 🪐 **Rocker-Bogie Rover:** 6-wheel Mars-style rover with servo steering, dual ESP32 and onboard sensing
-
 ---
 
 ### 🛠️ Tech stack
