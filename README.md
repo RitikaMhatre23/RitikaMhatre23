@@ -14,6 +14,7 @@
 - 🤖 I build complete robots end to end: **CAD → 3D printing → electronics → firmware → AI**
 - 📄 Co-author of a **published research paper** in IJIRT (2026) on a 3D-printed underwater ROV
 - 🏛️ Co-holder of a **registered industrial design** (Design No. 496211-001, The Patent Office, Govt. of India)
+- 👩‍🏫 Enjoy teaching robotics: instructor for a rocker-bogie rover build at a summer camp
 - 🔬 Interested in mobile robotics, healthcare robotics, IoT and machine learning for robots
 
 ---
@@ -34,6 +35,11 @@
 | 🌊 **[Underwater ROV for Marine Robotics](https://github.com/RitikaMhatre23/underwater-rov-marine-robotics)** | 3D-printed ROV with Wi-Fi web control, live ESP32-CAM video and pressure/temperature/obstacle sensing. Published paper + registered design | ESP32-S3, ESP32-CAM, BMP280, L298N, CAD |
 | 💊 **[Smart Pill Delivery Robot](https://github.com/RitikaMhatre23/smart-pill-delivery-robot)** | Hospital medicine-delivery robot with line following, RFID ward stops and ML static vs dynamic obstacle classification | Arduino Mega, Raspberry Pi 4, scikit-learn, Fusion 360 |
 | 🩺 **[Smart IoT Vital Sign Robot](https://github.com/RitikaMhatre23/smart-iot-vital-sign-robot)** | 1.22 m health-assistant robot that measures HR, SpO₂ and contactless body temperature, then streams them to an IoT dashboard with staff alerts (individual project, in development) | ESP32, Raspberry Pi 4, MAX30102, MLX90614, MQTT |
+
+---
+
+### 👩‍🏫 Teaching & mentoring
+- 🪐 **Summer camp instructor: Rocker-Bogie Rover.** Taught students to build a 6-wheel, Mars-style rocker-bogie rover from scratch, covering servo steering, dual-ESP32 control and onboard sensing.
 
 ---
 
